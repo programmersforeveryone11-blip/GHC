@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monagas - Sabores de la Tierra en un Instante</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght=400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #15803d; /* Verde frondoso inspirado en Caripe y las selvas de Monagas */
+        }
+        .heading-font {
+            font-family: 'Archivo Black', sans-serif;
+        }
+        .hero-bg {
+            min-height: 80vh;
+            background: linear-gradient(rgba(21, 128, 61, 0.85), rgba(22, 101, 52, 0.98)), 
+                        url('casabe.png') no-repeat center center/cover;
+        }
+        .wave-container {
+            background-color: #15803d;
+            position: relative;
+        }
+        .wave-svg {
+            position: absolute;
+            top: -99px;
+            width: 100%;
+            height: 100px;
+            fill: #15803d;
+        }
+        .card-shadow {
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+    </style>
+</head>
+<body class="text-white">
+
+    <section class="hero-bg flex items-center px-8 md:px-16">
+        <div class="max-w-3xl">
+            <h1 class="heading-font text-5xl md:text-8xl mb-4 leading-none">
+                SABORES DE MONAGAS <br> EN UN INSTANTE.
+            </h1>
+            <p class="text-xl mb-8 font-medium">La riqueza de Caripe y los llanos orientales directa a tu mesa.</p>
+        </div>
+    </section>
+
+    <div class="wave-container pt-20 pb-32">
+        <svg class="wave-svg" viewBox="0 0 1440 100" preserveAspectRatio="none">
+            <path d="M0,50 C240,120 480,0 720,50 C960,100 1200,0 1440,50 L1440,100 L0,100 Z"></path>
+        </svg>
+
+        <div class="text-center px-4 max-w-4xl mx-auto mb-20">
+            <div class="flex justify-center mb-6">
+                <svg width="60" height="60" viewBox="0 0 100 100" fill="#FFC700">
+                    <polygon points="50,15 15,85 85,85" />
+                    <circle cx="50" cy="50" r="10" fill="#15803d" />
+                </svg>
+            </div>
+            <h2 class="heading-font text-3xl md:text-4xl mb-4">Gastronomía Tradicional Monaguense, Hecha para Ti</h2>
+            <p class="text-sm uppercase tracking-widest opacity-90">Platos típicos del oriente listos en pocos minutos</p>
+        </div>
+
+        <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <div class="group">
+                <div class="bg-[#FFC700] p-4 rounded-xl card-shadow transition-transform group-hover:-translate-y-2">
+                    <div class="aspect-square bg-white rounded-lg overflow-hidden mb-4 relative">
+                        <img src="casabe.png" alt="Casabe" class="w-full h-full object-cover">
+                    </div>
+                    <div class="flex justify-between items-end text-[#166534] font-black italic">
+                        <span class="text-xl uppercase">CASABE CHORREADO</span>
+                        <span class="text-xs">092</span>
+                    </div>
+                </div>
+                <p class="mt-4 text-sm leading-relaxed opacity-90">
+                    <strong>Casabe Chorreado:</strong> Una delicia ancestral de los llanos de Monagas. Galletas crujientes de yuca cubiertas con una capa dulce de papelón derretido y queso blanco rallado. Listo para merendar.
+                </p>
+            </div>
+
+            <div class="group">
+                <div class="bg-[#FFC700] p-4 rounded-xl card-shadow transition-transform group-hover:-translate-y-2">
+                    <div class="aspect-square bg-white rounded-lg overflow-hidden mb-4 relative">
+                        <img src="carato.png" alt="Carato" class="w-full h-full object-cover">
+                    </div>
+                    <div class="flex justify-between items-end text-[#166534] font-black italic">
+                        <span class="text-xl uppercase">CARATO DE MAÍZ</span>
+                        <span class="text-xs">097</span>
+                    </div>
+                </div>
+                <p class="mt-4 text-sm leading-relaxed opacity-90">
+                    <strong>Carato de Maíz:</strong> Bebida tradicional espesa y refrescante, elaborada a base de maíz tierno cocido, aromatizada con especias dulces como guayabita y canela. Sírvelo bien frío.
+                </p>
+            </div>
+
+            <div class="group">
+                <div class="bg-[#FFC700] p-4 rounded-xl card-shadow transition-transform group-hover:-translate-y-2">
+                    <div class="aspect-square bg-white rounded-lg overflow-hidden mb-4 relative">
+                        <img src="dulce.png" alt="Dulce de Cajuil" class="w-full h-full object-cover">
+                    </div>
+                    <div class="flex justify-between items-end text-[#166534] font-black italic">
+                        <span class="text-xl uppercase">DULCE DE CAJUIL</span>
+                        <span class="text-xs">099</span>
+                    </div>
+                </div>
+                <p class="mt-4 text-sm leading-relaxed opacity-90">
+                    <strong>Dulce de Cajuil (Merey):</strong> Un clásico de la dulcería de Maturín. Deliciosos frutos de merey cocidos lentamente en almíbar de azúcar o papelón hasta lograr una textura suave y un sabor concentrado.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="text-center mt-20">
+            <a href="#" class="inline-block border-b-2 border-white pb-1 font-bold text-sm tracking-widest hover:opacity-75 transition-opacity">VER MENÚ COMPLETO</a>
+        </div>
+    </div>
+
+    <section class="py-24 bg-white text-[#15803d]">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <h2 class="heading-font text-5xl md:text-8xl">SABORES DE MONAGAS QUE CONQUISTAN TU PALADAR</h2>
+        </div>
+    </section>
+
+</body>
+</html>

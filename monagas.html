@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monagas | Corazón del Oriente</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght=400;500;700;800&display=swap"
+        rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #F0F2F5;
+            scroll-behavior: smooth;
+        }
+
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .bento-hover {
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .bento-hover:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .blob {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            z-index: 0;
+            pointer-events: none;
+        }
+    </style>
+</head>
+
+<body class="p-4 md:p-8 overflow-x-hidden">
+
+    <div class="max-w-7xl mx-auto space-y-8">
+
+        <nav
+            class="glass-nav sticky top-4 z-50 flex items-center justify-between rounded-full px-6 md:px-10 py-4 shadow-lg">
+            <div class="flex items-center gap-2">
+                <div
+                    class="w-8 h-8 bg-[#635BFF] rounded-lg rotate-12 flex items-center justify-center text-white font-black shadow-lg">
+                    M</div>
+                <div class="font-black text-2xl tracking-tighter uppercase text-[#1A1A1A]">Monagas</div>
+            </div>
+            <div class="hidden lg:flex space-x-10 font-bold text-[11px] uppercase tracking-[0.2em] text-gray-500">
+                <a href="#destinos" class="hover:text-[#635BFF] transition-colors">Destinos</a>
+                <a href="#cultura" class="hover:text-[#635BFF] transition-colors">Cultura</a>
+                <a href="#sabores" class="hover:text-[#635BFF] transition-colors">Sabores</a>
+            </div>
+            <button
+                class="bg-black text-white rounded-full px-8 py-2 text-xs font-black uppercase hover:scale-105 active:scale-95 transition-all shadow-md">
+                Explorar Oriente
+            </button>
+        </nav>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-4">
+            <div
+                class="md:col-span-8 bg-[#005B41] rounded-[50px] p-8 md:p-16 text-white flex flex-col justify-between min-h-[550px] relative overflow-hidden group bento-hover">
+                <div class="blob w-96 h-96 bg-[#EAFF5E] top-0 right-0 opacity-20 -mr-20 -mt-20"></div>
+                <div class="blob w-64 h-64 bg-emerald-400 bottom-0 left-0 opacity-30 -ml-20 -mb-20"></div>
+
+                <div class="relative z-10">
+                    <div class="flex items-center gap-2 mb-6">
+                        <span class="flex h-2 w-2 rounded-full bg-[#EAFF5E] animate-ping"></span>
+                        <div
+                            class="px-4 py-1 bg-white/10 backdrop-blur-md rounded-full text-[10px] font-black uppercase tracking-widest border border-white/20">
+                            Estado Monagas, Venezuela
+                        </div>
+                    </div>
+                    <h1 class="text-5xl md:text-8xl font-black leading-[0.9] mb-8 tracking-tighter">
+                        EL VERDE<br>QUE NUNCA<br>TERMINA
+                    </h1>
+                    <p class="text-white/70 max-w-md text-lg font-medium leading-relaxed">
+                        Tierra de la mística Cueva del Guácharo, los imponentes farallones de Miraflores y la energía vibrante de Maturín. Monagas no se visita, se vive intensamente.
+                    </p>
+                </div>
+
+                <div class="flex flex-wrap gap-4 relative z-10 mt-8">
+                    <a href="#destinos"
+                        class="bg-[#EAFF5E] text-black font-black py-4 px-10 rounded-full flex items-center gap-3 hover:shadow-[0_0_30px_rgba(234,255,94,0.4)] hover:-translate-y-1 transition-all text-sm">
+                        PLANEAR RUTA
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3"
+                                d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="md:col-span-4 grid grid-cols-1 gap-4">
+                <div
+                    class="bg-[#EAFF5E] rounded-[50px] p-8 flex flex-col justify-between relative overflow-hidden group bento-hover">
+                    <div
+                        class="absolute top-0 right-0 p-6 opacity-10 group-hover:rotate-12 transition-transform duration-500">
+                        <svg class="w-24 h-24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <circle cx="12" cy="12" r="5"></circle>
+                            <path
+                                d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42">
+                            </path>
+                        </svg>
+                    </div>
+                    <div>
+                        <h3 class="text-3xl font-black leading-none mb-2">CLIMA<br>DIVERSO</h3>
+                        <p class="text-[10px] font-black text-black/40 uppercase tracking-widest">Dos mundos térmicos</p>
+                    </div>
+                    <div class="mt-6">
+                        <div class="text-4xl font-black italic">22°C - 27°C</div>
+                        <p class="text-xs font-bold opacity-70 leading-tight mt-1">Desde el fresco montañoso de Caripe hasta el calor llanero en las sabanas de Maturín.</p>
+                    </div>
+                </div>
+
+                <div
+                    class="bg-white rounded-[50px] overflow-hidden relative group shadow-xl border border-gray-100 min-h-[250px] bento-hover">
+                    <img src="Entrada al Parque Nacional Cueva del Guácharo….jpg"
+                        class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-[2s] brightness-90"
+                        alt="Puertas de Miraflores">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent p-8 flex flex-col justify-end text-white">
+                        <div class="flex items-center gap-2 mb-2">
+                            <span class="text-[10px] font-black bg-red-600 px-2 py-0.5 rounded-full uppercase tracking-[0.2em]">Escalada Top</span>
+                        </div>
+                        <h4 class="text-2xl font-black italic">Puertas de Miraflores</h4>
+                        <p class="text-[10px] opacity-70 font-bold uppercase tracking-widest">Paredes de roca de 250m en el municipio Piar</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <section id="destinos" class="py-10">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+                <div class="space-y-2">
+                    <h2 class="text-6xl font-black leading-none uppercase italic tracking-tighter">
+                        MARAVILLAS DEL<br><span class="text-[#635BFF]">GUACHARO</span>
+                    </h2>
+                    <div class="h-2 w-24 bg-[#EAFF5E] rounded-full"></div>
+                </div>
+                <p class="text-gray-500 max-w-sm font-medium border-l-2 border-gray-200 pl-6 italic">
+                    Hogar de la primera maravilla natural de Venezuela: la Cueva del Guácharo, descubierta por Alejandro de Humboldt en 1799.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-4 md:h-[650px]">
+                <div class="md:col-span-2 md:row-span-2 rounded-[50px] overflow-hidden relative group shadow-2xl min-h-[400px] bento-hover">
+                    <img src="El mirador, Caripe-Monagas.jpg"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-[1.5s]"
+                        alt="Caripe">
+                    <div
+                        class="absolute bottom-0 left-0 right-0 p-10 bg-gradient-to-t from-black/90 via-black/40 to-transparent text-white">
+                        <span
+                            class="px-3 py-1 bg-[#635BFF] rounded-full text-[10px] font-black uppercase mb-4 inline-block tracking-widest">Monumento Nacional</span>
+                        <p class="font-black text-4xl mb-2 tracking-tighter">Parque Nacional El Guácharo</p>
+                        <p class="text-lg opacity-80 font-medium italic">Caripe, el jardín de oriente</p>
+                    </div>
+                </div>
+
+                <div class="rounded-[40px] overflow-hidden relative group bg-cyan-600 shadow-lg min-h-[200px] bento-hover">
+                    <img src="Catedral _Nuestra Señora Del Carmen_.jpg"
+                        class="w-full h-full object-cover mix-blend-multiply opacity-70 group-hover:scale-125 transition-transform duration-700"
+                        alt="Río Morichal Largo">
+                    <div class="absolute inset-0 flex flex-col justify-end p-6 text-left">
+                        <span class="text-[9px] font-black text-[#EAFF5E] uppercase tracking-widest">Aguas Cristalinas</span>
+                        <p class="text-white font-black text-xl leading-tight tracking-tighter italic uppercase mt-1">
+                            Río Morichal<br>Largo</p>
+                    </div>
+                </div>
+
+                <div
+                    class="bg-[#FF7EB3] rounded-[40px] flex flex-col items-center justify-center p-8 text-center shadow-lg group hover:rotate-2 transition-transform min-h-[200px] bento-hover">
+                    <svg class="w-12 h-12 text-white mb-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M3 21v-4m0 0V5a2 2 0 012-2h6.5l1 1H21l-3 6 3 6h-8.5l-1-1H5a2 2 0 00-2 2zm9-7h1"></path>
+                    </svg>
+                    <p class="text-3xl font-black text-white italic">AVENTURA</p>
+                    <p class="text-[10px] font-bold text-white/80 uppercase tracking-[0.3em]">Canyoning y Rappel</p>
+                </div>
+
+                <div class="md:col-span-2 rounded-[40px] overflow-hidden relative group shadow-xl min-h-[250px] bento-hover">
+                    <img src="Entrada a la Cueva del Guacharo, en el Estado Monagas, Venezuela_ hoyquehay.jpg"
+                        class="w-full h-full object-cover" alt="Selva de San Antonio">
+                    <div
+                        class="absolute inset-0 bg-black/50 flex flex-col items-center justify-center gap-2 group-hover:bg-black/30 transition-all text-center p-4">
+                        <p class="text-white font-black text-2xl tracking-tight uppercase">Salto de Aparicio</p>
+                        <span class="text-[#EAFF5E] font-bold text-xs uppercase tracking-widest">Cascadas ocultas en el Municipio Piar</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6" id="cultura">
+            <div class="bg-[#31304D] rounded-[50px] p-10 text-white relative overflow-hidden bento-hover">
+                <div
+                    class="w-14 h-14 bg-white/10 rounded-2xl flex items-center justify-center mb-8 border border-white/20 shadow-inner">
+                    <svg class="w-8 h-8 text-[#EAFF5E]" fill="currentColor" viewBox="0 0 24 24">
+                        <path
+                            d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z">
+                        </path>
+                    </svg>
+                </div>
+                <h3 class="text-3xl font-black mb-4 tracking-tighter italic">EL BAILE DEL MONO</h3>
+                <p class="text-white/70 text-sm leading-relaxed font-medium">
+                    Cada 28 de diciembre, <span class="text-[#EAFF5E] font-bold">Caicara de Maturín</span> se convierte en una fiesta indígena ancestral. Miles de personas bailan en hileras guiadas por el "Mono" bajo el ritmo del tambor y los instrumentos de viento.
+                </p>
+            </div>
+
+            <div
+                class="bg-white rounded-[50px] p-10 shadow-2xl border border-gray-50 flex flex-col justify-between bento-hover">
+                <div>
+                    <div class="w-14 h-14 bg-gray-100 rounded-2xl flex items-center justify-center mb-8">
+                        <svg class="w-8 h-8 text-[#005B41]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z">
+                            </path>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-3xl font-black mb-4 tracking-tighter italic">UBICACIÓN GEOGRÁFICA</h3>
+                    <p class="text-gray-500 text-sm leading-relaxed font-medium">
+                        Ubicado en la **Región Nororiental de Venezuela**. Limita con Sucre, Anzoátegui, Delta Amacuro y Bolívar. Es la puerta de enlace perfecta entre las serranías caribeñas, los Llanos Orientales y las selvas del Delta.
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-[#008170] rounded-[50px] p-10 text-white bento-hover">
+                <div class="w-14 h-14 bg-white/20 rounded-2xl flex items-center justify-center mb-8">
+                    <svg class="w-8 h-8 text-[#EAFF5E]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 2l9 4-9 4-9-4 9-4zM21 10l-9 4-9-4M21 14l-9 4-9-4"></path>
+                    </svg>
+                </div>
+                <h3 class="text-3xl font-black mb-4 tracking-tighter italic">BIODIVERSIDAD</h3>
+                <p class="text-white/80 text-sm leading-relaxed font-medium">
+                    Un mosaico de vida: desde los inmensos **bosques de Pino Caribe** en Uverito, pasando por sabanas de morichales, hasta bosques nublados de montaña habitados por aves endémicas como el Guácharo (*Steatornis caripensis*).
+                </p>
+            </div>
+        </div>
+
+        <section id="sabores" class="bg-[#EAFF5E] rounded-[60px] p-8 md:p-16 relative overflow-hidden shadow-xl">
+            <div class="blob w-80 h-80 bg-white/40 top-0 right-0 animate-pulse"></div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center relative z-10">
+                <div class="space-y-8">
+                    <div
+                        class="inline-block bg-black text-white text-[10px] font-black px-6 py-2 rounded-full uppercase tracking-widest">
+                        Sabores y Pulso Ciudadano
+                    </div>
+                    <h2 class="text-6xl md:text-8xl font-black leading-[0.85] tracking-tighter text-black">
+                        MATURÍN &<br>SABORES DE<br>ORIENTE
+                    </h2>
+                    <p class="text-xl font-bold text-black/70 border-l-[12px] border-black pl-8 max-w-lg italic">
+                        Disfruta de una arepa de cazón, una buena cachapa con queso de mano o el dulce de almíbar en Caripe.
+                    </p>
+
+                    <div class="grid grid-cols-3 gap-4 pt-4">
+                        <div class="bg-black/5 p-4 rounded-3xl text-center">
+                            <p class="text-3xl md:text-4xl font-black">52K</p>
+                            <p class="text-[9px] font-black uppercase opacity-60">Estadio Monumental</p>
+                        </div>
+                        <div class="bg-black/5 p-4 rounded-3xl text-center">
+                            <p class="text-3xl md:text-4xl font-black">Cacao</p>
+                            <p class="text-[9px] font-black uppercase opacity-60">Y Café de Altura</p>
+                        </div>
+                        <div class="bg-black/5 p-4 rounded-3xl text-center">
+                            <p class="text-3xl md:text-4xl font-black">Casabe</p>
+                            <p class="text-[9px] font-black uppercase opacity-60">De Sotillo</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative group">
+                    <div
+                        class="aspect-[4/5] bg-white rounded-[50px] overflow-hidden border-[15px] border-white shadow-2xl rotate-2 group-hover:rotate-0 transition-all duration-700">
+                        <img src="576953402310271876.jpg"
+                            alt="Café de Caripe" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all">
+                    </div>
+                    <div
+                        class="absolute -bottom-8 -left-8 bg-black text-white p-8 rounded-[35px] shadow-2xl max-w-[240px] -rotate-3 hover:rotate-0 transition-all">
+                        <p class="text-[10px] font-black uppercase text-[#EAFF5E] mb-2 tracking-widest">INFALIBLE</p>
+                        <p class="text-2xl font-black tracking-tighter leading-tight">Cachapa con Queso de Mano</p>
+                        <p class="text-xs font-bold text-gray-400 mt-2">La comida llanera se fusiona con la sazón de los caños del oriente.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <footer class="bg-black rounded-[60px] p-12 md:p-20 text-white relative overflow-hidden">
+            <div class="blob w-64 h-64 bg-[#005B41] top-0 right-0 opacity-20"></div>
+
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-12 relative z-10">
+                <div class="md:col-span-6 space-y-8">
+                    <div class="font-black text-6xl tracking-tighter italic uppercase">MONAGAS<span
+                            class="text-[#EAFF5E]">.</span></div>
+                    <p class="text-gray-400 text-lg max-w-md font-medium">
+                        Tu próxima aventura ecológica y cultural está en el oriente venezolano. Explora el estado Monagas.
+                    </p>
+                </div>
+
+                <div class="md:col-span-3 space-y-6">
+                    <h5 class="font-black text-[10px] uppercase tracking-[0.3em] text-[#EAFF5E]">Municipios Clave</h5>
+                    <ul class="space-y-4 text-sm font-bold text-gray-400">
+                        <li class="hover:text-white transition-colors">Maturín (Capital)</li>
+                        <li class="hover:text-white transition-colors">Caripe (Montaña)</li>
+                        <li class="hover:text-white transition-colors">Cedeño (Caicara)</li>
+                        <li class="hover:text-white transition-colors">Piar (Aragua de Maturín)</li>
+                    </ul>
+                </div>
+
+                <div class="md:col-span-3 flex flex-col justify-end items-end">
+                    <div class="text-right">
+                        <p class="text-[10px] font-black uppercase tracking-[0.5em] text-gray-600 mb-2">Oriente Venezolano</p>
+                        <p class="text-[10px] font-bold text-gray-400 uppercase">© 2026  MONAGAS</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+</body>
+
+</html>

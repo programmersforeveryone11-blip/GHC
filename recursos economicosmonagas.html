@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bitácora Económica - Recursos de Monagas</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght=400;600;700&family=Playfair+Display:ital,wght=0,700;1,700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background-color: #e2ebd5; /* Fondo verde pálido / tierra suave */
+            color: #2c3e50;
+        }
+        .main-container {
+            max-width: 900px;
+            margin: 2rem auto;
+            background-color: white;
+            border: 1px solid #b3cb97;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+        .top-banner {
+            background-color: #606c38; /* Verde oliva profundo */
+            padding: 0.5rem;
+            text-align: center;
+            font-size: 0.8rem;
+            color: #fff;
+            letter-spacing: 1px;
+            border-bottom: 4px solid #dda15e;
+        }
+        .header-section {
+            padding: 2rem;
+            background: linear-gradient(to bottom, #fdfcfb 0%, #e6dfd3 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            border-bottom: 2px solid #eee;
+        }
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid white;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin-bottom: 1rem;
+        }
+        .blog-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: #bc6c25;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+        }
+        .nav-links {
+            padding: 1rem;
+            text-align: center;
+            font-size: 0.85rem;
+            border-bottom: 1px solid #eee;
+            color: #283618;
+        }
+        .content-grid {
+            display: grid;
+            grid-template-columns: 250px 1fr;
+            gap: 2rem;
+            padding: 2rem;
+        }
+        .sidebar-box {
+            margin-bottom: 2rem;
+            border-top: 1px solid #606c38;
+            padding-top: 1rem;
+        }
+        .sidebar-title {
+            font-family: 'Playfair Display', serif;
+            color: #606c38;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+        .fact-finder {
+            background-color: #f4f7f0;
+            padding: 1rem;
+            border-radius: 10px;
+            font-size: 0.85rem;
+        }
+        .entry-date {
+            color: #bc6c25;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+        .entry-time {
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+        .entry-text {
+            line-height: 1.7;
+            font-size: 0.95rem;
+            margin-bottom: 2rem;
+            color: #4a5568;
+        }
+        .link-text {
+            color: #bc6c25;
+            text-decoration: underline;
+            cursor: pointer;
+        }
+        @media (max-width: 768px) {
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-container">
+        <div class="top-banner">
+            hidrocarburos | agroindustria | plantaciones forestales | ganadería | comercio
+        </div>
+
+        <header class="header-section">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=400" alt="Suelo productivo y sabana" class="profile-img">
+            <div class="text-center">
+                <p class="text-xs uppercase tracking-widest text-gray-500 mb-2">potencial y desarrollo de</p>
+                <h1 class="blog-title">Edo. Monagas</h1>
+            </div>
+        </header>
+
+        <div class="nav-links">
+            hidrocarburos | agroindustria | plantaciones forestales | ganadería | comercio
+        </div>
+
+        <div class="content-grid">
+            
+            <aside>
+                <div class="sidebar-box">
+                    <div class="sidebar-title">Indicadores</div>
+                    <p class="text-xs">Eje clave en la Faja Petrolífera del Orinoco y la producción de crudo.</p>
+                </div>
+
+                <div class="sidebar-box">
+                    <div class="sidebar-title">Secciones</div>
+                    <ul class="text-xs space-y-1">
+                        <li class="link-text">>> cultivos de Caripe</li>
+                        <li class="link-text">>> pino de Uverito</li>
+                    </ul>
+                </div>
+
+                <div class="fact-finder">
+                    <div class="sidebar-title text-center">Ficha Económica</div>
+                    <div class="mb-3">
+                        <p class="font-bold text-green-700 uppercase text-[10px]">Energía:</p>
+                        <p class="italic">Centro operativo de extracción de petróleo y gas natural.</p>
+                    </div>
+                    <div class="mb-3">
+                        <p class="font-bold text-green-700 uppercase text-[10px]">Agro y Madera:</p>
+                        <p>Gran productor de palma aceitera y madera de pino caribe.</p>
+                    </div>
+                    <div class="mb-3">
+                        <p class="font-bold text-green-700 uppercase text-[10px]">Zonas Clave:</p>
+                        <p>Maturín, El Furrial, Caripe y Temblador.</p>
+                    </div>
+                    <div class="mt-4 pt-2 border-t border-green-100">
+                        <p class="text-[10px] text-gray-400">Datos Macroregionales 2026</p>
+                    </div>
+                </div>
+            </aside>
+
+            <main>
+                <article>
+                    <div class="entry-date">Sector Energético e Industrial</div>
+                    <span class="entry-time">Hidrocarburos y el motor de El Furrial</span>
+                    <p class="entry-text">
+                        La principal fuente de ingresos económicos del estado Monagas proviene de la industria de los hidrocarburos. La región alberga yacimientos de petróleo pesado y gas asociado de enorme relevancia nacional, con complejos de extracción masiva ubicados en zonas estratégicas como El Furrial y su conectividad directa con los proyectos de la Faja Petrolífera del Orinoco. 
+                        <br><br>
+                        Esta fuerte actividad energética impulsa redes secundarias de servicios de ingeniería, transporte pesado, construcción civil y logística empresarial centralizados principalmente en su capital, Maturín.
+                    </p>
+                </article>
+
+                <article>
+                    <div class="entry-date">Sector Agropecuario y Forestal</div>
+                    <span class="entry-time">Monocultivos masivos, Café de altura y Madera</span>
+                    <p class="entry-text">
+                        En el ámbito agrícola, Monagas destaca por su gran diversidad geográfica. Las tierras templadas del norte, especialmente en el municipio Caripe, sostienen una producción tradicional de café de alta calidad, cítricos y hortalizas a pequeña y mediana escala.
+                        <br><br>
+                        Paralelamente, las extensas sabanas del centro y sur del estado están destinadas al desarrollo agroindustrial a gran escala, albergando masivas plantaciones de palma aceitera, yuca industrial y maíz. Asimismo, el sur comparte el Bosque de Uverito, una de las plantaciones de pino caribe más extensas del mundo, sustentando la producción de madera y derivados de celulosa de la región oriental.
+                    </p>
+                </article>
+            </main>
+        </div>
+
+        <footer class="p-8 border-t border-gray-100 text-center">
+            <div class="text-[10px] text-gray-400 mb-4">
+                hidrocarburos | agroindustria | plantaciones forestales | ganadería | comercio
+            </div>
+            <p class="text-[10px] text-gray-300">
+                Información Sintetizada © 2026 Geografía Económica de Venezuela. <br>
+                Monitoreando los sectores productivos de Oriente.
+            </p>
+        </footer>
+    </div>
+
+</body>
+</html>

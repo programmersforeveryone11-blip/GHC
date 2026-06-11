@@ -1,0 +1,66 @@
+/* Reset de estilos */
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+/* Fondo degradado premium para dar profundidad */
+background: radial-gradient(circle, #001a33 0%, #000814 100%);
+height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+font-family: 'Montserrat', sans-serif;
+color: white;
+overflow: hidden;
+}
+
+.wrapper {
+text-align: center;
+}
+
+.title {
+font-weight: 300;
+text-transform: uppercase;
+letter-spacing: 8px;
+font-size: 0.9rem;
+margin-bottom: 40px;
+opacity: 0.6;
+}
+
+.menu {
+display: flex;
+flex-direction: column;
+gap: 15px;
+}
+
+/* Estilo de los enlaces */
+.item {
+text-decoration: none;
+font-size: 3.5rem;
+font-weight: 700;
+text-transform: uppercase;
+transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+position: relative;
+letter-spacing: -1px;
+}
+
+/* Colores específicos con opacidad baja inicial */
+.anzoategui { color: #1a1a4d; } /* Azul muy oscuro */
+.monagas { color: #3498db; } /* Azul corporativo */
+.sucre { color: #a2d2ff; } /* Azul pastel/cielo */
+
+/* Efecto Premium al pasar el cursor (Hover) */
+.item:hover {
+letter-spacing: 4px; /* Se expande elegantemente */
+filter: brightness(1.5) drop-shadow(0 0 20px rgba(255,255,255,0.2));
+transform: translateY(-5px);
+}
+
+/* Efecto para que los otros se vuelvan borrosos cuando señalas uno */
+.menu:hover .item:not(:hover) {
+opacity: 0.2;
+filter: blur(4px);
+}

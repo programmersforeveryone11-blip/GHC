@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sucre - Sabores del Mar en un Instante</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0284c7; 
+        }
+        .heading-font {
+            font-family: 'Archivo Black', sans-serif;
+        }
+        .hero-bg {
+            min-height: 80vh;
+            background: linear-gradient(rgba(2, 132, 199, 0.85), rgba(3, 105, 161, 0.98)), 
+                        url('Playa medina Estado Sucre Venezuela.jpg') no-repeat center center/cover;
+        }
+        .wave-container {
+            background-color: #0284c7;
+            position: relative;
+        }
+        .wave-svg {
+            position: absolute;
+            top: -99px;
+            width: 100%;
+            height: 100px;
+            fill: #0284c7;
+        }
+        .card-shadow {
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+    </style>
+</head>
+<body class="text-white">
+
+    <section class="hero-bg flex items-center px-8 md:px-16">
+        <div class="max-w-3xl">
+            <h1 class="heading-font text-5xl md:text-8xl mb-4 leading-none">
+                SABORES DE SUCRE <br> EN UN INSTANTE.
+            </h1>
+            <p class="text-xl mb-8 font-medium">La auténtica sazón de las costas orientales lista para servir.</p>
+        </div>
+    </section>
+
+    <div class="wave-container pt-20 pb-32">
+        <svg class="wave-svg" viewBox="0 0 1440 100" preserveAspectRatio="none">
+            <path d="M0,50 C240,120 480,0 720,50 C960,100 1200,0 1440,50 L1440,100 L0,100 Z"></path>
+        </svg>
+
+        <div class="text-center px-4 max-w-4xl mx-auto mb-20">
+            <div class="flex justify-center mb-6">
+                <svg width="60" height="60" viewBox="0 0 100 100" fill="#FFC700">
+                    <circle cx="50" cy="35" r="20" />
+                    <path d="M10,70 Q25,60 40,70 T70,70 T100,70 L100,90 L10,90 Z" />
+                </svg>
+            </div>
+            <h2 class="heading-font text-3xl md:text-4xl mb-4">Gastronomía Marina de Sucre, Preparada para Ti</h2>
+            <p class="text-sm uppercase tracking-widest opacity-90">Platos típicos congelados y listos en pocos minutos</p>
+        </div>
+
+        <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8">
+            
+            <div class="group">
+                <div class="bg-[#FFC700] p-4 rounded-xl card-shadow transition-transform group-hover:-translate-y-2">
+                    <div class="aspect-square bg-white rounded-lg overflow-hidden mb-4 relative">
+                        <img src="save.png" alt="Cazón" class="w-full h-full object-cover">
+                    </div>
+                    <div class="flex justify-between items-end text-[#0369a1] font-black italic">
+                        <span class="text-xl uppercase">CAZÓN ORIENTAL</span>
+                        <span class="text-xs">091</span>
+                    </div>
+                </div>
+                <p class="mt-4 text-sm leading-relaxed opacity-90">
+                    <strong>Cazón Desmechado:</strong> Pescado guisado al estilo tradicional sucrense, con abundante ají dulce oriental, onoto, cebollín y un toque de ajo. Listo para rellenar tus arepas o empanadas.
+                </p>
+            </div>
+
+            <div class="group">
+                <div class="bg-[#FFC700] p-4 rounded-xl card-shadow transition-transform group-hover:-translate-y-2">
+                    <div class="aspect-square bg-white rounded-lg overflow-hidden mb-4 relative">
+                        <img src="38069559342671308.jpg" alt="Empanadas" class="w-full h-full object-cover">
+                    </div>
+                    <div class="flex justify-between items-end text-[#0369a1] font-black italic">
+                        <span class="text-xl uppercase">EMPANADAS</span>
+                        <span class="text-xs">094</span>
+                    </div>
+                </div>
+                <p class="mt-4 text-sm leading-relaxed opacity-90">
+                    <strong>Empanadas de Cazón:</strong> Las clásicas empanadas de harina de maíz con masa crujiente y dulce, rellenas del mejor cazón de la costa. Listas para calentar y disfrutar en el desayuno.
+                </p>
+            </div>
+
+            <div class="group">
+                <div class="bg-[#FFC700] p-4 rounded-xl card-shadow transition-transform group-hover:-translate-y-2">
+                    <div class="aspect-square bg-white rounded-lg overflow-hidden mb-4 relative">
+                        <img src="71K views · 3_4K reactions _ MIREN COMO QUEDO EL DULCE DE COCO _ Eljibaro Moderno _ Facebook.jpg" alt="Arroz con Coco" class="w-full h-full object-cover">
+                    </div>
+                    <div class="flex justify-between items-end text-[#0369a1] font-black italic">
+                        <span class="text-xl uppercase">ARROZ CON COCO</span>
+                        <span class="text-xs">096</span>
+                    </div>
+                </div>
+                <p class="mt-4 text-sm leading-relaxed opacity-90">
+                    <strong>Arroz con Coco:</strong> El postre emblemático de la región oriental, elaborado con leche de coco artesanal, arroz, papelón, canela en rama y clavos de olor para lograr una textura cremosa única.
+                </p>
+            </div>
+
+        </div>
+
+        <div class="text-center mt-20">
+            <a href="#" class="inline-block border-b-2 border-white pb-1 font-bold text-sm tracking-widest hover:opacity-75 transition-opacity">VER MENÚ COMPLETO</a>
+        </div>
+    </div>
+
+    <section class="py-24 bg-white text-[#0369a1]">
+        <div class="max-w-6xl mx-auto px-6 text-center">
+            <h2 class="heading-font text-5xl md:text-8xl">LLEVANDO EL SABOR DE SUCRE A TU MESA</h2>
+        </div>
+    </section>
+
+</body>
+</html>

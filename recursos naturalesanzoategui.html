@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anzoátegui - Recursos Naturales y Biodiversidad</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;900&family=Caveat:wght@700&family=Inter:wght@300;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #0f2027; /* Azul profundo oceánico para contrastar el paisaje costero de Anzoátegui */
+            font-family: 'Inter', sans-serif;
+            color: white;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .unbounded { font-family: 'Unbounded', cursive; }
+        .handwritten { font-family: 'Caveat', cursive; }
+
+        .main-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            background-color: #203a43;
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 30px 60px rgba(0,0,0,0.4);
+        }
+
+        .nav-link {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            opacity: 0.8;
+            transition: opacity 0.3s;
+        }
+        .nav-link:hover { opacity: 1; }
+
+        .hero-title {
+            font-size: clamp(3rem, 10vw, 6.5rem);
+            line-height: 0.8;
+            letter-spacing: -2px;
+        }
+
+        .orange-button {
+            background-color: #ff6b35;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 50px;
+            font-size: 0.75rem;
+            font-weight: bold;
+            display: inline-block;
+            text-transform: uppercase;
+            transition: transform 0.2s;
+        }
+        .orange-button:hover { transform: scale(1.05); }
+
+        /* Estilos sección Recursos (Columnas de catálogo natural) */
+        .botanical-column {
+            background-color: #2c5364;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            border-radius: 0 0 100px 100px;
+            height: 100%;
+        }
+
+        .botanical-circle-img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin: 20px 0;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .image-arch {
+            border-radius: 100px 100px 0 0;
+            object-fit: cover;
+        }
+
+        .image-circle-badge {
+            width: 100px;
+            height: 100px;
+            background-color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #0f2027;
+            font-size: 0.6rem;
+            font-weight: 900;
+            text-align: center;
+            padding: 10px;
+            transform: rotate(15deg);
+            box-shadow: 5px 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .content-orange-card {
+            background-color: #ff6b35;
+            border-radius: 20px;
+            padding: 40px;
+            color: white;
+            position: relative;
+        }
+
+        .cutout-image {
+            border-radius: 20px;
+            box-shadow: -15px 15px 0px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-container">
+        <header class="p-8 flex justify-between items-center">
+            <div class="unbounded text-xl font-black tracking-tight text-orange-400">ANZOÁTEGUI</div>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#" class="nav-link">Reservas</a>
+                <a href="#" class="nav-link">Ecosistemas</a>
+                <a href="#" class="nav-link">Biodiversidad</a>
+                <a href="#" class="nav-link">Turismo Sostenible</a>
+            </nav>
+            <div class="flex space-x-3">
+                <span class="w-8 h-8 bg-[#ff6b35] rounded-full flex items-center justify-center text-xs font-bold">f</span>
+                <span class="w-8 h-8 bg-[#ff6b35] rounded-full flex items-center justify-center text-xs font-bold">ig</span>
+            </div>
+        </header>
+
+        <section class="px-8 py-4 relative mb-12">
+            <div class="flex flex-col md:flex-row items-start md:items-end justify-between">
+                <div class="z-10 max-w-sm">
+                    <p class="handwritten text-2xl mb-2 text-orange-400">Tierra del Sol y Llanuras</p>
+                    <h1 class="hero-title unbounded font-black mb-6">RIQUE<br>ZA VIVA</h1>
+                    <p class="text-sm font-light mb-8 opacity-80">Un territorio privilegiado donde los arrecifes coralinos de Mochima se fusionan con los tesoros hídricos de los morichales y las llanuras del sur.</p>
+                    <a href="#" class="orange-button">Ver Zonas Protegidas</a>
+                </div>
+
+                <div class="mt-8 md:mt-0 flex space-x-4 items-end relative">
+                    <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=400" 
+                         alt="Arrecifes de coral caribeños" class="w-48 h-64 image-arch">
+                    <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&q=80&w=400" 
+                         alt="Sabana venezolana" class="w-40 h-48 rounded-full object-cover hidden lg:block">
+                    
+                    <div class="absolute -right-10 top-0 image-circle-badge unbounded uppercase">
+                        Eco<br>Sistemas<br>2026
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="grid grid-cols-1 md:grid-cols-4 gap-1 px-8 py-12 bg-[#0f2027]">
+            <div class="flex flex-col justify-center p-6">
+                <h4 class="text-xs uppercase tracking-[0.3em] mb-2 opacity-70">Catálogo</h4>
+                <h2 class="text-4xl unbounded font-light leading-none">BIÓ<br>SFERA</h2>
+            </div>
+
+            <div class="botanical-column">
+                <span class="text-[10px] uppercase tracking-widest opacity-60">Marítimo</span>
+                <p class="text-[11px] mt-4 opacity-80 leading-relaxed">Las bahías e islas albergan praderas de pastos marinos y densos manglares esenciales para el desove costero.</p>
+                <img src="https://images.unsplash.com/photo-1546026423-cc4642628d2b?auto=format&fit=crop&q=80&w=400" alt="Fauna marina caribeña" class="botanical-circle-img">
+            </div>
+
+            <div class="botanical-column translate-y-8">
+                <img src="https://images.unsplash.com/photo-1596328546171-77e37b5e8b31?auto=format&fit=crop&q=80&w=400" alt="Morichales" class="botanical-circle-img">
+                <span class="text-[10px] uppercase tracking-widest opacity-60">Fluvial</span>
+                <p class="text-[11px] mt-4 opacity-80 leading-relaxed">Los oasis de la palma de moriche purifican las cuencas de los ríos sureños que alimentan al Orinoco.</p>
+            </div>
+
+            <div class="botanical-column">
+                <span class="text-[10px] uppercase tracking-widest opacity-60">Humedales</span>
+                <p class="text-[11px] mt-4 opacity-80 leading-relaxed">La Laguna de Unare es un corredor natural donde miles de flamencos y aves migratorias se refugian.</p>
+                <img src="https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&q=80&w=400" alt="Flamencos y aves" class="botanical-circle-img">
+            </div>
+        </section>
+
+        <section class="p-8 grid md:grid-cols-2 gap-12 items-center bg-[#203a43]">
+            <div class="relative">
+                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&q=80&w=600" 
+                     alt="Montañas costeras del Parque Mochima" class="w-full h-[500px] cutout-image object-cover">
+            </div>
+
+            <div class="content-orange-card">
+                <h3 class="handwritten text-4xl mb-6 italic">Santuarios Ecológicos...</h3>
+                <p class="unbounded text-xl md:text-2xl font-bold leading-tight mb-8">
+                    La confluencia perfecta de hábitats que convierte a esta región en una despensa de biodiversidad y recursos hídricos.
+                </p>
+                <div class="space-y-4 text-sm opacity-90 leading-relaxed">
+                    <p>✓ Conservación de los arrecifes coralinos de las Chimanas.</p>
+                    <p>✓ Monitoreo y protección del flamenco rosado en humedales del norte.</p>
+                    <p>✓ Manejo ecológico de los acuíferos y bosques de galería llaneros.</p>
+                </div>
+            </div>
+        </section>
+
+        <footer class="p-12 text-center text-[10px] uppercase tracking-widest opacity-30">
+            © 2026 Geografía Turística - Preservación Ambiental de Anzoátegui
+        </footer>
+    </div>
+
+</body>
+</html>

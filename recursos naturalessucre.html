@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sucre - Retiros de Arte y Mar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;900&family=Caveat:wght@700&family=Inter:wght@300;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #16303f; /* Azul marino profundo inspirado en las costas de Sucre */
+            font-family: 'Inter', sans-serif;
+            color: white;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .unbounded { font-family: 'Unbounded', cursive; }
+        .handwritten { font-family: 'Caveat', cursive; }
+
+        .main-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background-color: #23455a;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+        }
+
+        .nav-link {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            opacity: 0.8;
+            transition: opacity 0.3s;
+        }
+        .nav-link:hover { opacity: 1; }
+
+        .hero-title {
+            font-size: clamp(3rem, 12vw, 8rem);
+            line-height: 0.8;
+            letter-spacing: -2px;
+        }
+
+        .orange-button {
+            background-color: #ff6b35;
+            color: white;
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-size: 0.7rem;
+            font-weight: bold;
+            display: inline-block;
+            text-transform: uppercase;
+            transition: transform 0.2s;
+        }
+        .orange-button:hover { transform: scale(1.05); }
+
+        /* Formas de las imágenes */
+        .image-arch {
+            border-radius: 100px 100px 0 0;
+            object-fit: cover;
+        }
+
+        .image-circle-badge {
+            width: 100px;
+            height: 100px;
+            background-color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #16303f;
+            font-size: 0.55rem;
+            font-weight: 900;
+            text-align: center;
+            padding: 10px;
+            transform: rotate(15deg);
+            box-shadow: 5px 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .content-orange-card {
+            background-color: #ff6b35;
+            border-radius: 20px;
+            padding: 40px;
+            color: white;
+            position: relative;
+        }
+
+        .scribble-overlay {
+            position: absolute;
+            right: 20px;
+            bottom: 20px;
+            opacity: 0.3;
+            width: 100px;
+        }
+
+        .cutout-image {
+            border-radius: 20px;
+            box-shadow: -15px 15px 0px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-container">
+        <header class="p-6 flex justify-between items-center">
+            <div class="unbounded text-xl font-black text-orange-400">EXPLORA SUCRE</div>
+            <nav class="hidden md:flex space-x-6">
+                <a href="#" class="nav-link">Playas</a>
+                <a href="#" class="nav-link">Gastronomía</a>
+                <a href="#" class="nav-link">Rutas</a>
+                <a href="#" class="nav-link">Reservas</a>
+            </nav>
+            <div class="flex space-x-2">
+                <span class="w-8 h-8 bg-orange-500 rounded flex items-center justify-center text-xs font-bold">f</span>
+                <span class="w-8 h-8 bg-orange-500 rounded flex items-center justify-center text-xs font-bold">ig</span>
+            </div>
+        </header>
+
+        <section class="px-8 py-4 relative">
+            <div class="flex flex-col md:flex-row items-start md:items-end justify-between">
+                <div class="z-10 max-w-sm">
+                    <p class="handwritten text-2xl mb-2 text-orange-400">Encuentros Creativos</p>
+                    <h1 class="hero-title unbounded font-black mb-4">INSPIR<br>ACIÓN</h1>
+                    <p class="text-sm font-light mb-6">Un viaje sensorial diseñado para quienes buscan fundirse con la brisa del Mar Caribe, el arte local y la historia colonial.</p>
+                    <a href="#" class="orange-button">Explorar Destinos</a>
+                </div>
+
+                <div class="mt-8 md:mt-0 flex space-x-4 items-end relative">
+                    <img src="Dona 3D glaseado ros.png" 
+                         alt="Costa tropical de Sucre" class="w-48 h-64 image-arch">
+                    <img src="Dona 3D glaseado ros(1).png" 
+                         alt="Buceo y aguas cristalinas" class="w-40 h-48 rounded-full object-cover hidden lg:block">
+                    
+                    <div class="absolute -right-10 top-0 image-circle-badge unbounded uppercase">
+                        Ruta<br>Caribe<br>2026
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="p-8 grid md:grid-cols-2 gap-8 items-center">
+            <div class="relative">
+                <img src="Dona 3D glaseado ros(1).png" 
+                     alt="Atardecer costero en Mochima" class="w-full h-96 cutout-image object-cover">
+            </div>
+
+            <div class="content-orange-card">
+                <h3 class="handwritten text-3xl mb-4 italic">El refugio oriental...</h3>
+                <p class="unbounded text-lg md:text-xl font-bold leading-snug mb-6">
+                    Una pausa necesaria entre la Península de Paria y Cumaná. Nuestro circuito cultural invita a descubrir la esencia de la primogénita del continente.
+                </p>
+                <p class="text-xs opacity-90 leading-relaxed max-w-xs">
+                    Talleres de fotografía costera, rutas históricas por castillos coloniales, cata de cacao artesanal en Paria y música tradicional bajo las palmeras caribeñas.
+                </p>
+                <svg class="scribble-overlay" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M0 50 C30 20, 40 80, 70 50 C90 30, 95 70, 100 50" stroke="white" stroke-width="2" />
+                    <path d="M0 65 C20 40, 50 90, 70 65 C85 50, 90 80, 100 65" stroke="white" stroke-width="1" opacity="0.5"/>
+                </svg>
+            </div>
+        </section>
+
+        <footer class="p-8 text-center text-[10px] uppercase tracking-widest opacity-40">
+            Turismo Consciente y Tradición Viva — Estado Sucre 2026
+        </footer>
+    </div>
+
+</body>
+</html>

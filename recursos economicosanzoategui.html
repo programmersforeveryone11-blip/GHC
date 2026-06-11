@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anzoátegui - Desarrollo Económico y Producción</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600;700&family=Playfair+Display:ital,wght=0,700;1,700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background-color: #f7ede2; /* Fondo arena suave */
+            color: #2c3e50;
+        }
+        .main-container {
+            max-width: 900px;
+            margin: 2rem auto;
+            background-color: white;
+            border: 1px solid #f2cc8f;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+        .top-banner {
+            background-color: #3d5a80; /* Azul industrial/marítimo */
+            padding: 0.5rem;
+            text-align: center;
+            font-size: 0.8rem;
+            color: #fff;
+            letter-spacing: 1px;
+            border-bottom: 4px solid #98c1d9;
+        }
+        .header-section {
+            padding: 2rem;
+            background: linear-gradient(to bottom, #fdfcfb 0%, #eedecc 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            border-bottom: 2px solid #eee;
+        }
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid white;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            margin-bottom: 1rem;
+        }
+        .blog-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            color: #e07a5f;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+        }
+        .nav-links {
+            padding: 1rem;
+            text-align: center;
+            font-size: 0.85rem;
+            border-bottom: 1px solid #eee;
+            color: #293241;
+        }
+        .content-grid {
+            display: grid;
+            grid-template-columns: 250px 1fr;
+            gap: 2rem;
+            padding: 2rem;
+        }
+        .sidebar-box {
+            margin-bottom: 2rem;
+            border-top: 1px solid #3d5a80;
+            padding-top: 1rem;
+        }
+        .sidebar-title {
+            font-family: 'Playfair Display', serif;
+            color: #3d5a80;
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+        .fact-finder {
+            background-color: #f0f4f8;
+            padding: 1rem;
+            border-radius: 10px;
+            font-size: 0.85rem;
+        }
+        .entry-date {
+            color: #e07a5f;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            margin-bottom: 0.5rem;
+        }
+        .entry-time {
+            font-weight: bold;
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+            display: block;
+        }
+        .entry-text {
+            line-height: 1.7;
+            font-size: 0.95rem;
+            margin-bottom: 2rem;
+            color: #4a5568;
+        }
+        .link-text {
+            color: #e07a5f;
+            text-decoration: underline;
+            cursor: pointer;
+        }
+        @media (max-width: 768px) {
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-container">
+        <div class="top-banner">
+            complejo josé | industria petrolera | agricultura | pesca | turismo costero
+        </div>
+
+        <header class="header-section">
+            <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&q=80&w=400" alt="Costas de Anzoátegui" class="profile-img">
+            <div class="text-center">
+                <p class="text-xs uppercase tracking-widest text-gray-500 mb-2">potencial geoeconómico del</p>
+                <h1 class="blog-title">Edo. Anzoátegui</h1>
+            </div>
+        </header>
+
+        <div class="nav-links">
+            complejo josé | industria petrolera | agricultura | pesca | turismo costero
+        </div>
+
+        <div class="content-grid">
+            
+            <aside>
+                <div class="sidebar-box">
+                    <div class="sidebar-title">Actividad Núcleo</div>
+                    <p class="text-xs">Eje fundamental de la Faja Petrolífera del Orinoco y refinación pesada.</p>
+                </div>
+
+                <div class="sidebar-box">
+                    <div class="sidebar-title">Complejos</div>
+                    <ul class="text-xs space-y-1">
+                        <li class="link-text">>> petroquímica de josé</li>
+                        <li class="link-text">>> puerto de guanta</li>
+                    </ul>
+                </div>
+
+                <div class="fact-finder">
+                    <div class="sidebar-title text-center">Ficha Económica</div>
+                    <div class="mb-3">
+                        <p class="font-bold text-blue-800 uppercase text-[10px]">Petróleo y Gas:</p>
+                        <p class="italic">Sede del Complejo Industrial e Hidrocarburífero José Antonio Anzoátegui.</p>
+                    </div>
+                    <div class="mb-3">
+                        <p class="font-bold text-blue-800 uppercase text-[10px]">Sector Agro:</p>
+                        <p>Producción de maní, maíz, sorgo y ganadería extensiva.</p>
+                    </div>
+                    <div class="mb-3">
+                        <p class="font-bold text-blue-800 uppercase text-[10px]">Zonas Clave:</p>
+                        <p>Barcelona, Puerto La Cruz, El Tigre y Anaco.</p>
+                    </div>
+                    <div class="mt-4 pt-2 border-t border-blue-100">
+                        <p class="text-[10px] text-gray-400">Datos Macroregionales 2026</p>
+                    </div>
+                </div>
+            </aside>
+
+            <main>
+                <article>
+                    <div class="entry-date">Sector Industrial y Energético</div>
+                    <span class="entry-time">Complejo Petroquímico y la Faja del Orinoco</span>
+                    <p class="entry-text">
+                        Anzoátegui posee una economía fuertemente industrializada y es uno de los ejes energéticos más importantes del país. Su territorio alberga una parte sustancial de la Faja Petrolífera del Orinoco, complementada por el Complejo Industrial José Antonio Anzoátegui, uno de los centros petroquímicos y de almacenamiento de crudo más grandes de la región caribeña.
+                        <br><br>
+                        A la par de la extracción de crudo y gas (centralizada en áreas como Anaco y San Tomé), el puerto comercial de Guanta y las ciudades de Barcelona y Puerto La Cruz dinamizan el comercio, el sector inmobiliario y el transporte marítimo a gran escala.
+                    </p>
+                </article>
+
+                <article>
+                    <div class="entry-date">Sector Agropecuario y de Servicios</div>
+                    <span class="entry-time">Mesas de Guanipa, Pesca Marina y Turismo</span>
+                    <p class="entry-text">
+                        Hacia las regiones del centro y sur, específicamente en las Mesas de Guanipa y los alrededores de El Tigre, la economía se diversifica hacia una sólida base agropecuaria. Destaca la producción mecanizada de cereales como el maíz y el sorgo, plantaciones masivas de maní, raíces como la yuca, y una ganadería bovina extensiva de doble propósito.
+                        <br><br>
+                        Por su parte, el norte costero aprovecha la riqueza pesquera marina y mantiene un importante sector de servicios turísticos y de hospitalidad, impulsado por el Parque Nacional Mochima y los complejos residenciales y hoteleros de la costa oriental.
+                    </p>
+                </article>
+            </main>
+        </div>
+
+        <footer class="p-8 border-t border-gray-100 text-center">
+            <div class="text-[10px] text-gray-400 mb-4">
+                complejo josé | industria petrolera | agricultura | pesca | turismo costero
+            </div>
+            <p class="text-[10px] text-gray-300">
+                Información Sintetizada © 2026 Geografía Económica de Venezuela. <br>
+                Desarrollo sostenible y productivo de la región nororiental.
+            </p>
+        </footer>
+    </div>
+
+</body>
+</html>

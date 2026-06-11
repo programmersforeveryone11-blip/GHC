@@ -1,0 +1,39 @@
+body {
+    background-color: #f1ede4;
+    font-family: 'Quicksand', sans-serif;
+    overflow-x: hidden;
+}
+
+.title-font {
+    font-family: 'Fredoka One', cursive;
+}
+
+.blob-bg {
+    background-color: #e9e5d4;
+    border-radius: 45% 55% 70% 30% / 30% 40% 60% 70%;
+    filter: blur(10px);
+    opacity: 0.7;
+}
+
+.card {
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    border-radius: 1.5rem;
+}
+
+/* Textura de puntos */
+.dots-pattern {
+    background-image: radial-gradient(#d1ccc0 2px, transparent 2px);
+    background-size: 12px 12px;
+    width: 150px;
+    height: 150px;
+    opacity: 0.5;
+}
+
+.hand-drawn-arrow {
+    fill: none;
+    stroke: #9a8069;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    opacity: 0.6;
+}

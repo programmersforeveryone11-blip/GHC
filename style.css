@@ -1,0 +1,262 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+
+body {
+font-family: 'Inter', sans-serif;
+background-color: #f8fafc;
+}
+
+/* Efecto Oscurecer Hero al pasar el cursor */
+.hero-gradient {
+background-image: url('https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&q=80&w=2000');
+background-size: cover;
+background-position: center;
+position: relative;
+transition: all 0.5s ease;
+}
+
+.hero-overlay {
+position: absolute;
+inset: 0;
+background: rgba(0, 0, 0, 0.3); /* Estado inicial */
+transition: background 0.5s ease;
+}
+
+.hero-gradient:hover .hero-overlay {
+background: rgba(0, 0, 0, 0.7); /* Se oscurece al pasar el cursor */
+}
+
+.card-zoom:hover img {
+transform: scale(1.1);
+}
+
+.custom-shadow {
+box-shadow: 0 10px 30px -5px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilo para el menú dropdown */
+#dropdownMenu.show {
+display: block;
+animation: fadeIn 0.2s ease-out;
+}
+
+@keyframes fadeIn {
+from { opacity: 0; transform: translateY(-10px); }
+to { opacity: 1; transform: translateY(0); }
+}
+
+/* Contenedor principal */
+.info-venezuela-container {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+gap: 25px;
+padding: 40px 0;
+}
+
+/* Estilo de la Card Informativa */
+.info-card {
+background: #ffffff;
+padding: 30px;
+border-radius: 24px;
+border: 1px solid #e2e8f0;
+transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+cursor: pointer;
+position: relative;
+overflow: hidden;
+}
+
+/* Efecto interactivo al pasar el mouse */
+.info-card:hover {
+transform: translateY(-10px);
+box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+border-color: #3b82f6; /* Color azul de WANDER.ve */
+}
+
+.tag {
+background: #eff6ff;
+color: #2563eb;
+padding: 4px 12px;
+border-radius: 99px;
+font-size: 0.75rem;
+font-weight: 700;
+text-transform: uppercase;
+}
+
+.info-card h3 {
+font-size: 1.5rem;
+font-weight: 800;
+margin: 15px 0;
+color: #1e293b;
+}
+
+.description {
+color: #64748b;
+line-height: 1.6;
+font-size: 0.95rem;
+margin-bottom: 20px;
+}
+
+/* Botón falso que aparece al hover */
+.interactive-element {
+font-weight: 600;
+color: #3b82f6;
+font-size: 0.9rem;
+opacity: 0;
+transform: translateX(-10px);
+transition: all 0.3s ease;
+}
+
+.info-card:hover .interactive-element {
+opacity: 1;
+transform: translateX(0);
+}
+
+.info-card:hover h3 {
+color: #2563eb;
+}
+/* Tarjetas de la lista */
+.plato-card {
+background: white;
+border-radius: 20px;
+overflow: hidden;
+cursor: pointer;
+box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+transition: transform 0.3s ease;
+}
+
+.plato-card:hover {
+transform: scale(1.03);
+}
+
+.plato-card img {
+width: 100%;
+height: 200px;
+object-fit: cover;
+}
+
+.plato-info {
+padding: 15px;
+text-align: center;
+}
+
+.plato-info h4 { font-weight: 700; color: #1e293b; }
+
+/* MODAL (Pantalla completa) */
+.modal-overlay {
+position: fixed;
+inset: 0;
+background: rgba(0, 0, 0, 0.8);
+backdrop-filter: blur(5px);
+z-index: 1000;
+display: flex;
+align-items: center;
+justify-content: center;
+padding: 20px;
+opacity: 0;
+pointer-events: none;
+transition: opacity 0.3s ease;
+}
+
+.modal-overlay.show {
+opacity: 1;
+pointer-events: auto;
+}
+
+.modal-content {
+background: white;
+max-width: 600px;
+width: 100%;
+border-radius: 30px;
+overflow: hidden;
+position: relative;
+transform: translateY(20px);
+transition: transform 0.3s ease;
+}
+
+.modal-overlay.show .modal-content {
+transform: translateY(0);
+}
+
+.close-btn {
+position: absolute;
+top: 15px;
+right: 20px;
+font-size: 30px;
+background: white;
+width: 40px;
+height: 40px;
+border-radius: 50%;
+border: none;
+cursor: pointer;
+z-index: 10;
+box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+}
+
+#modalImg {
+width: 100%;
+height: 300px;
+object-fit: cover;
+}
+
+.modal-text { padding: 30px; }
+.modal-text h2 { font-size: 1.8rem; font-weight: 800; margin-bottom: 10px; }
+.modal-text p { color: #64748b; line-height: 1.6; }
+.modal-stats { margin-top: 20px; display: flex; gap: 20px; color: #3b82f6; font-weight: 600; }
+
+/* Estilos de la Lista Playera */
+.beach-link {
+display: flex;
+align-items: center;
+background: white;
+padding: 18px 25px;
+border-radius: 20px;
+text-decoration: none;
+color: #164e63; /* cyan-900 */
+font-weight: 700;
+transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+border: 1px solid transparent;
+box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+}
+
+.beach-link:hover {
+background: #e0f2fe; /* cyan-100 */
+border-color: #7dd3fc; /* cyan-300 */
+transform: translateX(8px);
+box-shadow: -5px 10px 20px rgba(125, 211, 252, 0.2);
+}
+
+.icon-box {
+width: 40px;
+height: 40px;
+background: #f0f9ff;
+border-radius: 12px;
+display: flex;
+align-items: center;
+justify-content: center;
+margin-right: 15px;
+color: #0891b2; /* cyan-600 */
+font-size: 1.2rem;
+transition: transform 0.3s ease;
+}
+
+.beach-link:hover .icon-box {
+background: white;
+transform: rotate(-10deg) scale(1.1);
+}
+
+.beach-link .arrow {
+margin-left: auto;
+font-size: 0.8rem;
+opacity: 0.3;
+transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.beach-link:hover .arrow {
+opacity: 1;
+transform: translateX(5px);
+color: #0891b2;
+}
+
+/* Tipografía extra para el título */
+h3 .fa-palm-tree {
+filter: drop-shadow(0 2px 4px rgba(0,0,0,0.1));
+}

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consejería Clínica - Latifah Sabrina Ilhami</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Indie+Flower&family=Patrick+Hand&family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-red-check: #ff4d4d;
+            --note-yellow: #fff9c4;
+            --note-green: #e8f5e9;
+            --note-blue: #e3f2fd;
+            --note-pink: #fce4ec;
+        }
+
+        body {
+            background-color: #f0f0f0;
+            background-image: 
+                linear-gradient(45deg, #ffffff 25%, transparent 25%), 
+                linear-gradient(-45deg, #ffffff 25%, transparent 25%), 
+                linear-gradient(45deg, transparent 75%, #ffffff 75%), 
+                linear-gradient(-45deg, transparent 75%, #ffffff 75%);
+            background-size: 40px 40px;
+            background-position: 0 0, 0 20px, 20px -20px, -20px 0px;
+            background-color: #ffcccc; /* Base roja suave para el patrón de cuadros */
+            font-family: 'Quicksand', sans-serif;
+            margin: 0;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        /* Texturas de Scrapbook */
+        .denim-corner {
+            position: fixed;
+            width: 300px;
+            height: 300px;
+            background: #2c3e50;
+            background-image: radial-gradient(circle, #34495e 1px, transparent 1px);
+            background-size: 3px 3px;
+            z-index: -1;
+            box-shadow: inset 0 0 50px rgba(0,0,0,0.5);
+        }
+
+        .top-right { top: -50px; right: -50px; border-radius: 0 0 0 100%; transform: rotate(5deg); }
+        .bottom-left { bottom: -50px; left: -50px; border-radius: 0 100% 0 0; transform: rotate(-5deg); }
+
+        /* Estilos de Tarjetas */
+        .sticky-note {
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 5px 5px 15px rgba(0,0,0,0.1);
+            position: relative;
+            transition: transform 0.3s ease;
+        }
+        
+        .sticky-note:hover {
+            transform: scale(1.02) rotate(1deg);
+        }
+
+        .handwritten {
+            font-family: 'Patrick Hand', cursive;
+        }
+
+        .title-handwritten {
+            font-family: 'Indie Flower', cursive;
+            font-weight: bold;
+            color: #2d3436;
+        }
+
+        /* Elementos Decorativos */
+        .paper-clip {
+            position: absolute;
+            top: -15px;
+            right: 20px;
+            width: 30px;
+            height: 60px;
+            border: 3px solid #d63031;
+            border-radius: 20px;
+            opacity: 0.8;
+        }
+
+        .tape {
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            transform: translateX(-50%) rotate(-2deg);
+            width: 100px;
+            height: 35px;
+            background: rgba(255, 255, 255, 0.4);
+            backdrop-filter: blur(2px);
+            border: 1px dashed rgba(0,0,0,0.1);
+        }
+
+        .arrow {
+            position: absolute;
+            font-size: 3rem;
+            color: #2d3436;
+            opacity: 0.6;
+            pointer-events: none;
+        }
+
+        .main-title-container {
+            background: white;
+            padding: 1rem 2rem;
+            border-radius: 50px;
+            box-shadow: 0 10px 0 #d1d8e0;
+            display: inline-block;
+            transform: rotate(-2deg);
+        }
+
+        .main-k {
+            font-size: 8rem;
+            font-family: 'Indie Flower', cursive;
+            color: #1e3799;
+            line-height: 1;
+            margin-right: -10px;
+        }
+
+        ul {
+            list-style: none;
+            padding-left: 1.5rem;
+        }
+
+        ul li::before {
+            content: "•";
+            color: #2d3436;
+            font-weight: bold;
+            display: inline-block; 
+            width: 1em;
+            margin-left: -1em;
+        }
+
+        @media (max-width: 768px) {
+            .main-k { font-size: 5rem; }
+            .sticky-note { padding: 1.5rem; }
+        }
+    </style>
+</head>
+<body class="p-4 md:p-12">
+
+    <!-- Elementos de Fondo -->
+    <div class="denim-corner top-right"></div>
+    <div class="denim-corner bottom-left"></div>
+
+    <!-- Contenedor Principal -->
+    <div class="max-w-6xl mx-auto relative">
+        
+        <!-- Sección de Encabezado -->
+        <div class="flex flex-col items-center mb-16 text-center">
+            <div class="main-title-container mb-4">
+                <div class="flex items-center">
+                    <span class="main-k">t</span>
+                    <div class="text-left">
+                        
+                        <h1 class="text-4xl md:text-6xl font-bold text-[#1e3799] handwritten" style="margin-bottom: -10px;">odo sobre</h1>
+                        <h2 class="text-4xl md:text-5xl font-bold text-[#1e3799] handwritten">el codigo</h2>
+                    </div>
+                </div>
+            </div>
+            <div class="bg-white px-6 py-2 rounded-lg shadow-md rotate-1">
+                <p class="font-bold text-gray-800">css,html,js</p>
+                <p class="text-gray-600">programacion</p>
+            </div>
+        </div>
+
+        <!-- Layout de Cuadrícula para Secciones -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <!-- Sección 1: Definición -->
+            <div class="sticky-note bg-[#e8f5e9] md:col-span-1 lg:col-span-1 rotate-[-1deg]">
+                <div class="tape"></div>
+                <h3 class="title-handwritten text-xl mb-4 uppercase border-b-2 border-green-200 pb-2">Herramientas </h3>
+                <div class="space-y-4 text-sm handwritten text-lg">
+                    <p><strong>herramientas de edicion de codigo:</strong> se utilizo la herramienta visual estudio code que es (comúnmente conocido como VS Code) es un editor de código fuente gratuito, ligero y extremadamente potente desarrollado por Microsoft. Está disponible para Windows, macOS y Linux, y se ha convertido en la herramienta favorita de la gran mayoría de los programadores a nivel mundia.</p>
+                    <p><strong>github y vercel como servidores:</strong>Tanto GitHub  como Vercel son herramientas fundamentales en el desarrollo de software actual, especialmente en la creación de páginas y aplicaciones web.</p>
+                </div>
+                <div class="absolute -top-10 -left-10 text-4xl">🏠</div>
+            </div>
+
+            <!-- Sección 2: Definición Según Expertos -->
+            <div class="sticky-note bg-white md:col-span-1 lg:col-span-2 shadow-2xl rotate-[1deg]">
+                <div class="paper-clip"></div>
+                <h3 class="title-handwritten text-xl mb-4 uppercase text-red-600">para que usamos cada lenguaje</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 handwritten text-lg">
+                    <div>
+                        <p class="font-bold">HTML></p>
+                        <p class="text-sm">html es la fuente princial de la web la estructura solida para que funcione, es decir poder agregar texto imagenes y videos, tambien cosas como enlaces y dirrecciones a otros htmls.</p>
+                    </div>
+                    <div>
+                        <p class="font-bold">CSS</p>
+                        <p class="text-sm">utilizado principalmente para trabajar la estetica pura de la web es decir colores tamaños ordenes y estilos de cada elemento agregado con el html.</p>
+                    </div>
+                    <div class="md:col-span-2">
+                        <p class="font-bold">JAVA SCRIPT</p>
+                        <p class="text-sm">se utiliza para darle dinamica y iteligencia complementando en la web como el sistema nervioso que la hace reaccionar y actuar.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sección 3: Rol del Consejero -->
+            <div class="sticky-note bg-[#e3f2fd] rotate-[2deg]">
+                <div class="paper-clip" style="border-color: #0984e3;"></div>
+                <h3 class="title-handwritten text-xl mb-4 uppercase">HTML</h3>
+                <ul class="handwritten text-lg space-y-1">
+                    <li>HTML significa HyperText Markup Language (Lenguaje de Marcado de Hipertexto)</li>
+                    <li>es el esqueleto de una página web</li>
+                    <li>HTML no es un lenguaje de programación</li>
+                    <li>HTML funciona utilizando etiquetas</li>
+                    <li>Es un lenguaje de marcado</li>
+                    <li>es elque estructura la web. y es facil de usar</li>
+                </ul>
+            </div>
+
+            <!-- Sección 4: Características -->
+            <div class="sticky-note bg-[#fff9c4] rotate-[-2deg]">
+                <div class="absolute -top-4 left-1/2 -translate-x-1/2 w-8 h-8 bg-green-500 rounded-full shadow-inner opacity-80"></div>
+                <h3 class="title-handwritten text-xl mb-4 uppercase text-yellow-700">CSS</h3>
+                <ul class="handwritten text-lg space-y-1">
+                    <li>CSS significa Cascading Style Sheets (Hojas de Estilo en Cascada)</li>
+                    <li>CSS es la ropa, el maquillaje y el estilo</li>
+                    <li>CSS funciona aplicando "reglas" a los elementos que creaste en tu archivo HTML</li>
+                    <li>es la tecnología que se encarga del diseño, los colores, las tipografías y el aspecto visual de una página web.</li>
+                </ul>
+                <div class="absolute -bottom-6 -left-6 text-4xl">🍄</div>
+            </div>
+
+            <!-- Sección 5: Objetivos -->
+            <div class="sticky-note bg-[#fce4ec] rotate-[1deg]">
+                <div class="tape" style="background: rgba(255, 100, 150, 0.2);"></div>
+                <h3 class="title-handwritten text-xl mb-4 uppercase text-pink-600">JAVA SCRIPT</h3>
+                <ul class="handwritten text-lg space-y-1">
+                    <li>JavaScript (abreviado comúnmente como JS)</li>
+                    <li>es el lenguaje de programación que se encarga de darle interactividad, dinamismo y vida a las páginas web.</li>
+                    <li>interactividad básica: Menús desplegables que se abren al hacer clic</li>
+                    <li>ejemplo;// 1. Buscamos el botón en la página usando su identidad
+                        const miBoton = document.querySelector('#boton-alerta');
+                        
+                        // 2. Le decimos que esté "atento" a que alguien le haga clic
+                        miBoton.addEventListener('click', function() {
+                            
+                            // 3. Esta es la acción que se ejecutará al hacer clic
+                            alert('¡Hola! Has hecho clic en el botón y JavaScript respondió.');
+                            
+                        });</li>
+                </ul>
+                <div class="absolute -bottom-8 -right-4 text-5xl">🧸</div>
+            </div>
+
+        </div>
+
+        <!-- Flechas Decorativas -->
+        <div class="hidden lg:block">
+            <div class="arrow" style="top: 15%; left: 35%; transform: rotate(-20deg);">➔</div>
+            <div class="arrow" style="top: 25%; right: 15%; transform: rotate(70deg);">➔</div>
+            <div class="arrow" style="bottom: 35%; left: 20%; transform: rotate(160deg);">➔</div>
+            <div class="arrow" style="bottom: 15%; right: 25%; transform: rotate(-40deg);">➔</div>
+        </div>
+
+    </div>
+
+    <!-- Decoración de Pie de Página -->
+    <div class="fixed bottom-4 right-4 text-4xl animate-bounce">🍓</div>
+    <div class="fixed bottom-10 left-10 text-4xl opacity-50 rotate-12">⭐</div>
+
+</body>
+</html>

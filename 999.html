@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Economía de Anzoátegui - Potencia del Oriente</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus+Jakarta+Sans', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .bg-lime { background-color: #D4E200; }
+        .text-lime { color: #D4E200; }
+        .bg-brand-blue { background-color: #1E3A8A; }
+        .text-brand-blue { color: #1E3A8A; }
+        .bg-brand-orange { background-color: #FF5A1F; }
+        .bg-brand-pink { background-color: #FF4E88; }
+        .bg-brand-yellow { background-color: #FFD700; }
+        
+        .diagonal-bg {
+            clip-path: polygon(0 0, 100% 0, 100% 90%, 0% 100%);
+        }
+        .card-pop {
+            transition: transform 0.3s ease;
+        }
+        .card-pop:hover {
+            transform: scale(1.05) rotate(-1deg);
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-900">
+
+    <!-- Hero Section con múltiples colores -->
+    <header class="relative overflow-hidden min-h-screen flex items-center bg-brand-blue">
+        <!-- Bloques de color estilo "Color-Blocking" -->
+        <div class="absolute top-0 right-0 w-1/4 h-full bg-lime opacity-100 hidden md:block"></div>
+        <div class="absolute top-0 right-1/4 w-12 h-full bg-brand-orange opacity-100 hidden md:block"></div>
+        
+        <!-- Círculos decorativos -->
+        <div class="absolute -top-20 -left-20 w-64 h-64 bg-brand-pink rounded-full opacity-50 blur-3xl"></div>
+
+        <div class="container mx-auto px-6 relative z-10 py-20">
+            <div class="max-w-3xl">
+                <div class="bg-brand-yellow inline-block px-4 py-1 rounded mb-4">
+                    <span class="text-brand-blue font-bold text-sm tracking-widest uppercase">Región Oriental</span>
+                </div>
+                <h1 class="text-7xl md:text-9xl font-extrabold text-white leading-tight mb-8 drop-shadow-lg">
+                    Economía de<br><span class="text-lime">Anzoátegui</span>
+                </h1>
+                <p class="text-white text-2xl font-medium mb-10 max-w-xl border-l-4 border-brand-orange pl-6">
+                    Descubre el motor energético y turístico que impulsa el futuro de Venezuela.
+                </p>
+                <div class="flex gap-4">
+                    <div class="bg-brand-orange text-white px-8 py-4 rounded-full text-xl font-bold shadow-lg">
+                        Recursos Naturales
+                    </div>
+                    <div class="bg-white text-brand-blue px-8 py-4 rounded-full text-xl font-bold shadow-lg">
+                        Potencial 2026
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="absolute bottom-0 left-0 w-full h-24 bg-brand-yellow flex items-center">
+            <div class="container mx-auto px-6 overflow-hidden">
+                <div class="whitespace-nowrap flex gap-10 text-brand-blue font-bold uppercase tracking-tighter text-xl">
+                    <span>• Petróleo • Turismo • Pesca • Industria • Puerto • Comercio •</span>
+                    <span class="hidden md:inline">• Petróleo • Turismo • Pesca • Industria • Puerto • Comercio •</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sección de Visión General con Colores Contrastados -->
+    <section class="py-24 bg-brand-orange">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-wrap items-center bg-white rounded-[3rem] overflow-hidden shadow-2xl">
+                <div class="w-full md:w-1/2 p-12 lg:p-20">
+                    <h2 class="text-5xl font-extrabold text-brand-blue mb-6">Visión Estratégica</h2>
+                    <div class="w-20 h-3 bg-brand-pink mb-8"></div>
+                    <p class="text-gray-700 text-lg leading-relaxed mb-6">
+                        La visión estratégica de Anzoátegui se centra en consolidarse como el eje de desarrollo energético e industrial del país, aprovechando su ubicación geográfica privilegiada frente al Mar Caribe.
+
+                        El objetivo a largo plazo es dejar de ser una economía puramente extractiva (dependiente del petróleo crudo) y transformarse en una economía diversificada. Esto se busca lograr mediante:
+                        
+                            La industrialización del gas natural.
+                        
+                            El fortalecimiento del comercio marítimo internacional.
+                        
+                            El impulso del turismo receptivo de alta gama y la producción agropecuaria en la zona centro-sur.
+                    </p>
+                    <div class="bg-lime p-6 rounded-2xl inline-block">
+                        <span class="text-brand-blue font-bold">Ubicación: Frente al Mar Caribe</span>
+                    </div>
+                </div>
+                <div class="w-full md:w-1/2 h-[500px] relative">
+                    <img src="https://images.unsplash.com/photo-1496417263034-38ec4f0b665a?auto=format&fit=crop&q=80&w=800" alt="[Puerto Industrial]" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-brand-blue/20"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pilares con fondo de color sólido -->
+    <section class="py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-0 rounded-[2.5rem] overflow-hidden shadow-2xl">
+                <div class="bg-lime p-12 card-pop">
+                    <div class="text-brand-blue text-6xl font-black mb-4">01</div>
+                    <h3 class="text-3xl font-bold text-brand-blue mb-4 uppercase">Energía</h3>
+                    <p class="text-brand-blue/80 font-medium">Anzoátegui es la puerta de entrada a la Faja Petrolífera del Orinoco. Cuenta con el Complejo Industrial General de División José Antonio Anzoátegui (en Jose), uno de los centros petroquímicos y de mejoramiento de crudo más importantes de América Latina. Además, concentra las mayores reservas de gas natural del país.</p>
+                </div>
+                <div class="bg-brand-pink p-12 card-pop text-white">
+                    <div class="text-white text-6xl font-black mb-4">02</div>
+                    <h3 class="text-3xl font-bold mb-4 uppercase">Turismo</h3>
+                    <p class="text-white/90 font-medium">Su ubicación es clave. Conecta al norte con el mercado del Caribe y el Atlántico, y al sur con el río Orinoco, sirviendo de puente comercial natural para el oriente venezolano.</p>
+                </div>
+                <div class="bg-brand-yellow p-12 card-pop">
+                    <div class="text-brand-blue text-6xl font-black mb-4">03</div>
+                    <h3 class="text-3xl font-bold text-brand-blue mb-4 uppercase">Puerto</h3>
+                    <p class="text-brand-blue/80 font-medium">El Puerto de Guanta y los terminales de almacenamiento en Jose son infraestructuras vitales. Guanta es uno de los puertos más eficientes del país para la exportación e importación de carga general, contenedores y productos industriales, lo que facilita el comercio internacional directo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detalle de Sectores con Estilo Visual de Bloques -->
+    <section class="py-24 bg-brand-blue text-white">
+        <div class="container mx-auto px-6 mb-12">
+            <h2 class="text-6xl font-black italic">SECTORES CLAVE</h2>
+        </div>
+        <div class="container mx-auto px-6 grid md:grid-cols-2 gap-10">
+            <div class="flex gap-6 items-start bg-white/10 p-8 rounded-3xl border-l-8 border-lime">
+                <div class="bg-lime text-brand-blue p-4 rounded-xl font-bold">PET</div>
+                <div>
+                    <h4 class="text-2xl font-bold mb-2">Petróleo y Petroquímica</h4>
+                    <p class="text-blue-100"> Refinación, mejoramiento de crudo extrapesado y producción de derivados químicos (metanol, urea, amoníaco).</p>
+                </div>
+            </div>
+            <div class="flex gap-6 items-start bg-white/10 p-8 rounded-3xl border-l-8 border-brand-orange">
+                <div class="bg-brand-orange text-white p-4 rounded-xl font-bold">COM</div>
+                <div>
+                    <h4 class="text-2xl font-bold mb-2">Industria del Gas</h4>
+                    <p class="text-blue-100">Extracción y procesamiento de gas natural para el consumo interno y con miras a la exportación petroquímica.</p>
+                </div>
+            </div>
+            <div class="flex gap-6 items-start bg-white/10 p-8 rounded-3xl border-l-8 border-brand-pink">
+                <div class="bg-brand-pink text-white p-4 rounded-xl font-bold">PES</div>
+                <div>
+                    <h4 class="text-2xl font-bold mb-2">Industria Pesquera</h4>
+                    <p class="text-blue-100">Exportación de productos del mar y sustento de comunidades pesqueras locales.</p>
+                </div>
+            </div>
+            <div class="flex gap-6 items-start bg-white/10 p-8 rounded-3xl border-l-8 border-brand-yellow">
+                <div class="bg-brand-yellow text-brand-blue p-4 rounded-xl font-bold">AGR</div>
+                <div>
+                    <h4 class="text-2xl font-bold mb-2">Turismo y Hotelería</h4>
+                    <p class="text-blue-100">Concentrado en el eje Barcelona-Puerto La Cruz-Lechería (complejos turísticos, marinas, hoteles) y las islas del Parque Nacional Mochima.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tabla de Datos con Colores Vivos -->
+    <section class="py-24 bg-lime">
+        <div class="container mx-auto px-6">
+            <div class="bg-white rounded-3xl shadow-2xl p-10 overflow-hidden relative border-b-[16px] border-brand-orange">
+                <h2 class="text-4xl font-black text-brand-blue mb-10 uppercase tracking-tighter">Resumen de Impacto Regional</h2>
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left">
+                        <thead>
+                            <tr class="text-brand-pink border-b-4 border-brand-pink/20">
+                                <th class="pb-4 font-black">ÁREA</th>
+                                <th class="pb-4 font-black">ESTATUS</th>
+                                <th class="pb-4 font-black text-right">POTENCIAL</th>
+                            </tr>
+                        </thead>
+                        <tbody class="text-brand-blue font-bold">
+                            <tr class="border-b border-gray-100">
+                                <td class="py-6">Industria del Gas</td>
+                                <td class="py-6"><span class="bg-brand-blue text-white px-4 py-1 rounded-full">Líder</span></td>
+                                <td class="py-6 text-right">95%</td>
+                            </tr>
+                            <tr class="border-b border-gray-100">
+                                <td class="py-6">Hotelería de Playa</td>
+                                <td class="py-6"><span class="bg-brand-orange text-white px-4 py-1 rounded-full">Creciendo</span></td>
+                                <td class="py-6 text-right">80%</td>
+                            </tr>
+                            <tr class="border-b border-gray-100">
+                                <td class="py-6">Exportación Marítima</td>
+                                <td class="py-6"><span class="bg-brand-pink text-white px-4 py-1 rounded-full">Estable</span></td>
+                                <td class="py-6 text-right">88%</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galería con Imágenes -->
+    <section class="py-24 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="group relative overflow-hidden rounded-[3rem] h-[400px]">
+                    <img src="paisaje.jpg" alt="[Costa de Anzoátegui]" class="w-full h-full object-cover transition-transform group-hover:scale-110">
+                    <div class="absolute bottom-6 left-6 bg-white p-4 rounded-2xl shadow-xl">
+                        <p class="text-brand-blue font-bold">Desarrollo Turístico</p>
+                    </div>
+                </div>
+                <div class="group relative overflow-hidden rounded-[3rem] h-[400px]">
+                    <img src="agricola.jpg" alt="[Agricultura Anzoátegui]" class="w-full h-full object-cover transition-transform group-hover:scale-110">
+                    <div class="absolute bottom-6 left-6 bg-brand-orange p-4 rounded-2xl shadow-xl">
+                        <p class="text-white font-bold">Riqueza Agrícola</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Super Colorido -->
+    <footer class="bg-brand-pink py-20 text-white">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-wrap justify-between items-end">
+                <div class="w-full md:w-1/2 mb-10 md:mb-0">
+                    <h2 class="text-7xl font-black mb-6 uppercase leading-none italic">Anzoátegui es<br><span class="text-brand-yellow">Grande</span></h2>
+                    <p class="text-xl font-bold opacity-80">Información sobre el progreso económico del estado.</p>
+                </div>
+                <div class="text-right">
+                    <div class="bg-white text-brand-pink p-8 rounded-full inline-block font-black text-4xl mb-4">
+                        2024
+                    </div>
+                    <p class="text-sm font-bold tracking-widest">ESTADO POTENCIA VENEZUELA</p>
+                </div>
+            </div>
+            <div class="mt-20 border-t-2 border-white/20 pt-8 flex flex-wrap justify-between text-xs font-bold uppercase tracking-widest">
+                <span>Economía Regional</span>
+                <span>@AnzoateguiAvanza</span>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

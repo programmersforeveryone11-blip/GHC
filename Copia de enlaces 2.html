@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explora el Oriente</title>
+    <style>
+        /* Estilo del fondo animado */
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(120deg, #a1c4fd, #c2e9fb, #84fab0, #a1c4fd);
+            background-size: 400% 400%;
+            animation: oceanFlow 15s ease infinite;
+            overflow: hidden;
+        }
+
+        /* Animación suave de colores playeros */
+        @keyframes oceanFlow {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        h1 {
+            color: white;
+            font-weight: 300;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            margin-bottom: 50px;
+            text-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* Contenedor de enlaces */
+        .menu {
+            text-align: center;
+        }
+
+        .menu a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            font-size: 2.5rem;
+            font-weight: bold;
+            margin: 20px 0;
+            transition: all 0.4s ease;
+            text-transform: lowercase; /* Como pediste las letras */
+            letter-spacing: 2px;
+        }
+
+        /* Efecto al pasar el ratón */
+        .menu a:hover {
+            transform: scale(1.1);
+            text-shadow: 0px 0px 20px rgba(255,255,255,0.8);
+            letter-spacing: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="menu">
+        <a href="recursos economicosanzoategui.html">anzoategui</a>
+        <a href="recursos economicosmonagas.html">monagas</a>
+        <a href="recursos economicosucre.html">sucre</a>
+    </div>
+
+</body>
+</html>

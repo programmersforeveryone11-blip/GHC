@@ -1,0 +1,211 @@
+/* Configuración General */
+body {
+font-family: 'Inter', sans-serif;
+background-color: #f5f5f1;
+color: #1a1a1a;
+}
+
+h1, h2, h3, .serif {
+font-family: 'Playfair Display', serif;
+}
+
+/* Header / Hero Section */
+.hero-section {
+background-color: #111;
+color: #fff;
+}
+
+.subtitle-label {
+color: #a1a1aa; /* text-zinc-400 */
+letter-spacing: 0.3em;
+font-size: 0.875rem; /* text-sm */
+margin-bottom: 0.5rem;
+text-transform: uppercase;
+}
+
+.hero-title {
+font-size: clamp(4rem, 10vw, 9rem); /* Adaptable de 7xl a 9xl */
+font-weight: 700;
+margin-bottom: 2rem;
+letter-spacing: -0.05em;
+}
+
+.hero-description {
+max-width: 28rem;
+color: #d4d4d8; /* text-zinc-300 */
+font-weight: 300;
+line-height: 1.625;
+}
+
+.hero-description p {
+margin-bottom: 1rem;
+}
+
+/* Portrait Container */
+.portrait-container {
+position: relative;
+width: 280px;
+height: 380px;
+overflow: hidden;
+border-radius: 150px 150px 0 0;
+border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.decoration-corner {
+position: absolute;
+top: -1rem;
+left: -1rem;
+width: 3rem;
+height: 3rem;
+border-top: 2px solid rgba(255, 255, 255, 0.3);
+border-left: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.decorative-bg-text {
+position: absolute;
+top: 50%;
+right: 0;
+transform: translateY(-50%) translateX(25%);
+opacity: 0.05;
+pointer-events: none;
+font-weight: 700;
+font-size: 20rem;
+white-space: nowrap;
+}
+
+/* Frames de Imágenes */
+.image-frame {
+border: 1px solid rgba(0, 0, 0, 0.1);
+box-shadow: 10px 10px 0px rgba(0, 0, 0, 0.05);
+transition: transform 0.3s ease;
+background: white;
+padding: 8px;
+}
+
+.image-frame-rounded {
+border: 1px solid rgba(0, 0, 0, 0.1);
+box-shadow: 10px 10px 0px rgba(0, 0, 0, 0.05);
+background: white;
+padding: 8px;
+border-radius: 9999px 9999px 0 0;
+overflow: hidden;
+width: 16rem;
+height: 20rem;
+}
+
+.image-frame-dark {
+border: 1px solid rgba(255, 255, 255, 0.1);
+box-shadow: 10px 10px 0px rgba(255, 255, 255, 0.1);
+background: #1a1a1a;
+padding: 8px;
+}
+
+/* Secciones y Tipografía */
+.section-heading {
+font-size: 3rem;
+font-weight: 300;
+margin-bottom: 2rem;
+line-height: 1.2;
+}
+
+.italic-heading {
+font-family: 'Playfair Display', serif;
+font-style: italic;
+font-size: clamp(2rem, 6vw, 3.75rem);
+margin-bottom: 4rem;
+}
+
+.person-label {
+font-size: 0.75rem;
+text-transform: uppercase;
+letter-spacing: 0.2em;
+color: #a1a1aa;
+text-align: center;
+}
+
+.quote-text {
+font-size: 1.875rem;
+font-weight: 600;
+line-height: 1.25;
+}
+
+.divider {
+height: 1px;
+background: rgba(0, 0, 0, 0.1);
+margin: 2rem 0;
+}
+
+/* Timeline */
+.timeline-grid {
+display: grid;
+grid-template-columns: 1fr;
+border-top: 1px solid #e4e4e7;
+border-bottom: 1px solid #e4e4e7;
+padding: 3rem 0;
+}
+
+@media (min-width: 768px) {
+.timeline-grid {
+grid-template-columns: repeat(3, 1fr);
+}
+}
+
+.year-card {
+border-left: 1px solid #ddd;
+padding: 0 1.5rem;
+}
+
+.year-title {
+font-size: 2.25rem;
+font-weight: 700;
+margin-bottom: 1rem;
+}
+
+.year-event {
+font-size: 0.75rem;
+font-weight: 700;
+text-transform: uppercase;
+margin-bottom: 0.5rem;
+}
+
+.year-desc {
+font-size: 0.75rem;
+line-height: 1.625;
+color: #71717a;
+}
+
+.last-card {
+border-right: 1px solid #e4e4e7;
+}
+
+/* Footer */
+.footer-section {
+background-color: #09090b; /* text-zinc-950 */
+color: #fff;
+}
+
+.footer-quote {
+font-size: 0.75rem;
+line-height: 1.625;
+color: #a1a1aa;
+font-style: italic;
+}
+
+.footer-heading {
+font-size: clamp(3rem, 8vw, 6rem);
+font-weight: 300;
+font-style: italic;
+font-family: 'Playfair Display', serif;
+}
+
+.footer-coat-of-arms {
+position: absolute;
+bottom: 0;
+right: 0;
+padding: 2rem;
+opacity: 0.1;
+}
+
+.footer-coat-of-arms img {
+filter: grayscale(100%) invert(100%);
+}
